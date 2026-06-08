@@ -26,4 +26,8 @@ A Java console-based Number Guessing Game developed during my Java Internship.
 2. Run:
    java NumberGuessingGame
 
+## Project Output
+
+![Output](screenshots/output1.png)
+![Output](screenshots/output2.png)
 
