@@ -1,33 +1,66 @@
-# Number Guessing Game
+# Java Internship Project
 
-A Java console-based Number Guessing Game developed during my Java Internship.
+This repository contains Java projects developed during my Java Internship.
 
-## Features
+## Project 1: Number Guessing Game
 
-- Random number generation (1-100)
-- High/Low feedback
-- Input validation using Exception Handling
-- Score tracking
-- Multiple rounds
-- Limited attempts
+A console-based game where the user tries to guess a randomly generated number.
 
-## Technologies Used
+### Features
 
-- Java
-- IntelliJ IDEA
-- Git
-- GitHub
+* Random number generation (1–100)
+* High/Low hints
+* Exception handling for invalid input
+* Multiple rounds
+* Score tracking
+* Limited attempts
+
+### Technologies Used
+
+* Java
+* IntelliJ IDEA
+* Git
+* GitHub
+
+### Output
+
+![Output 1](Project-1-Number-Guessing-Game/screenshots/output1.png)
+
+![Output 2](Project-1-Number-Guessing-Game/screenshots/output2.png)
+
+---
+
+## Project 2: Student Grade Calculator
+
+A Java console application that calculates the total marks, average percentage, and grade of a student based on marks entered for different subjects.
+
+### Features
+
+* User input for subjects and marks
+* Total marks calculation
+* Percentage calculation
+* Grade determination (A, B, C, D, F)
+* Simple and interactive console interface
+
+### Technologies Used
+
+* Java
+* IntelliJ IDEA
+* Git
+* GitHub
+
+### Output
+
+![Output](Project-2-Student-Grade-Calculator/screenshots/output.png)
+
 
 ## How to Run
 
-1. Compile:
-   javac NumberGuessingGame.java
+1. Open the project in IntelliJ IDEA.
+2. Navigate to the required project folder.
+3. Open the Java file.
+4. Run the program using the Run button.
 
-2. Run:
-   java NumberGuessingGame
+## Author
 
-## Project Output
-
-![Output](screenshots/output1.png)
-![Output](screenshots/output2.png)
-
+Kushagra Sengar
